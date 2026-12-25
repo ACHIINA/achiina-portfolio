@@ -8,7 +8,7 @@ window.PROFILE = {
     heading: "プロフィール・研究",
     role: "国際政治学を学ぶ大学院生",
     bio: "国際政治学・国際政治経済（IPE）や外交史に関心を持ち、一次史料や公文書を扱うための道具を個人で作っています。",
-    researchTitle: "主な関心・研究テーマ（仮・あとで編集）",
+    researchTitle: "主な関心・研究テーマ",
     researchItems: [
       "戦後〜冷戦終結期の外交史・国際制度",
       "経済安全保障・通商政策・国際政治経済（IPE）",
@@ -26,7 +26,7 @@ window.PROFILE = {
     heading: "Profile & Research",
     role: "Graduate student in International Politics",
     bio: "Studying international politics, international political economy (IPE), and diplomatic history. I build small software tools for working with primary sources and public archives.",
-    researchTitle: "Research Interests (Draft — edit later)",
+    researchTitle: "Research Interests",
     researchItems: [
       "Postwar diplomatic history & international institutions",
       "Economic security, trade policy & IPE",
