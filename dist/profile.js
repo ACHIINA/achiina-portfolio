@@ -20,6 +20,10 @@ window.PROFILE = {
     links: [
       { label: "GitHub", url: "https://github.com/ACHIINA" },
       { label: "外交史料公開速報（Live）", url: "https://diplomatic-archives-feed.archive-notes.workers.dev" },
+      // 公開アカウントができたらコメントを外してURLを入れるだけで表示されます
+      // { label: "X", url: "https://x.com/..." },
+      // { label: "Note", url: "https://note.com/..." },
+      // { label: "LinkedIn", url: "https://www.linkedin.com/in/..." },
     ],
   },
   en: {
@@ -38,6 +42,10 @@ window.PROFILE = {
     links: [
       { label: "GitHub", url: "https://github.com/ACHIINA" },
       { label: "Diplomatic Archives Feed (Live)", url: "https://diplomatic-archives-feed.archive-notes.workers.dev" },
+      // Uncomment and fill in once public accounts are created:
+      // { label: "X", url: "https://x.com/..." },
+      // { label: "Note", url: "https://note.com/..." },
+      // { label: "LinkedIn", url: "https://www.linkedin.com/in/..." },
     ],
   },
 };

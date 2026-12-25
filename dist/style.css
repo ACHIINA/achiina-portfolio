@@ -571,6 +571,14 @@ html[lang="ja"] .intro-title {
   color: var(--muted);
 }
 
+.drawer-preview {
+  width: 100%;
+  border: 1px solid var(--rule);
+  margin: 4px 0 18px;
+  display: block;
+  background: var(--surface);
+}
+
 .drawer-actions {
   display: flex;
   gap: 8px;

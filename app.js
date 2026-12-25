@@ -253,6 +253,7 @@ window.flagSvg = function (code) {
     document.getElementById("drawerBody").innerHTML = `
       <h2 id="drawerTitle" class="drawer-title">${esc(state.lang === "ja" ? w.titleJa : w.titleEn)}</h2>
       <p class="drawer-subtitle">${esc(w.id)}</p>
+      ${w.preview ? `<img class="drawer-preview" src="${esc(w.preview)}" alt="${esc(state.lang === "ja" ? w.titleJa : w.titleEn)} preview" loading="lazy">` : ""}
       <div class="drawer-actions">
         ${w.live ? `<a class="btn-solid" href="${safeHref(w.live)}" target="_blank" rel="noopener noreferrer">${esc(t.dOpenLive)}</a>` : ""}
         <a class="btn-ghost" href="${safeHref(w.repo)}" target="_blank" rel="noopener noreferrer">${esc(t.dOpenRepo)}</a>
