@@ -2,18 +2,24 @@
 (function () {
   const NODES = [
     { id: "US", label: "US", lat: 38.9, lon: -77.04, ox: 7, oy: 3 },
-    { id: "GB", label: "UK", lat: 51.5, lon: -0.12, ox: -22, oy: -5 },
-    { id: "EU", label: "EU", lat: 46.2, lon: 6.14, ox: 7, oy: 9 },
+    { id: "GB", label: "UK", lat: 51.5, lon: -0.12, ox: -22, oy: -6 },
+    { id: "DE", label: "DE", lat: 52.52, lon: 13.4, ox: 7, oy: -5 },
+    { id: "CH", label: "CH", lat: 46.95, lon: 7.45, ox: 7, oy: 10 },
     { id: "JP", label: "JP", lat: 35.68, lon: 139.65, ox: 7, oy: 4 },
-    { id: "CN", label: "CN", lat: 39.9, lon: 116.4, ox: -22, oy: -3 },
+    { id: "KR", label: "KR", lat: 37.57, lon: 126.98, ox: -21, oy: 10 },
+    { id: "AU", label: "AU", lat: -35.28, lon: 149.13, ox: 7, oy: 4 },
+    { id: "CN", label: "CN", lat: 39.9, lon: 116.4, ox: -22, oy: -4 },
   ];
 
   const ARCS = [
     ["US", "GB"],
-    ["GB", "EU"],
+    ["GB", "DE"],
+    ["DE", "CH"],
     ["US", "JP"],
     ["GB", "JP"],
-    ["JP", "CN"],
+    ["JP", "KR"],
+    ["JP", "AU"],
+    ["KR", "CN"],
   ];
 
   const canvas = document.getElementById("globeCanvas");

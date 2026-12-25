@@ -129,7 +129,7 @@ window.flagSvg = function (code) {
 
   function renderCountryStrip() {
     const strip = document.getElementById("heroCountries");
-    const order = ["JP", "US", "GB", "EU", "CN"];
+    const order = ["JP", "US", "GB", "KR", "AU", "DE", "CH", "EU", "CN"];
     strip.innerHTML = order.map((code) => `
       <button type="button" class="country-chip ${state.region === code ? "active" : ""}" data-region="${code}">
         ${window.flagSvg(code)}<span>${esc(REGION_NAME[state.lang][code])}</span>
