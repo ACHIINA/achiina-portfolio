@@ -11,6 +11,14 @@ window.flagSvg = function (code) {
       return '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#003399"/><circle cx="9" cy="6" r="3.2" fill="none" stroke="#ffcc00" stroke-width="1.1" stroke-dasharray="0.9 1.6"/></svg>';
     case "CN":
       return '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#de2910"/><polygon points="4,2 4.6,3.8 6.5,3.8 5,4.9 5.5,6.7 4,5.6 2.5,6.7 3,4.9 1.5,3.8 3.4,3.8" fill="#ffde00"/></svg>';
+    case "KR":
+      return '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#ffffff"/><circle cx="9" cy="6" r="2.8" fill="#cd2e3a"/><path d="M6.2 6a2.8 2.8 0 0 0 5.6 0 1.4 1.4 0 0 0-2.8 0 1.4 1.4 0 0 1-2.8 0z" fill="#0047a0"/></svg>';
+    case "AU":
+      return '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#012169"/><rect width="8.5" height="6" fill="#012169"/><path d="M0 0l8.5 6M8.5 0L0 6" stroke="#fff" stroke-width="1.2"/><path d="M4.25 0v6M0 3h8.5" stroke="#c8102e" stroke-width="1.2"/><circle cx="13.5" cy="4" r="0.9" fill="#fff"/><circle cx="15" cy="7.5" r="0.8" fill="#fff"/><circle cx="12.5" cy="8.8" r="0.9" fill="#fff"/></svg>';
+    case "DE":
+      return '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" fill="#111111"/><rect y="4" width="18" height="4" fill="#dd0000"/><rect y="8" width="18" height="4" fill="#ffce00"/></svg>';
+    case "CH":
+      return '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#d52b1e"/><rect x="7.6" y="2.6" width="2.8" height="6.8" fill="#fff"/><rect x="5.6" y="4.6" width="6.8" height="2.8" fill="#fff"/></svg>';
     default:
       return "";
   }
@@ -89,13 +97,13 @@ window.flagSvg = function (code) {
   };
 
   const REGION_NAME = {
-    ja: { US: "米国", GB: "英国", JP: "日本", EU: "欧州", CN: "中国" },
-    en: { US: "US", GB: "UK", JP: "Japan", EU: "Europe", CN: "China" },
+    ja: { US: "米国", GB: "英国", JP: "日本", EU: "欧州", CN: "中国", KR: "韓国", AU: "豪州", DE: "独", CH: "瑞" },
+    en: { US: "US", GB: "UK", JP: "Japan", EU: "Europe", CN: "China", KR: "Korea", AU: "Australia", DE: "Germany", CH: "Switzerland" },
   };
 
   const REGION_SHORT = {
-    ja: { US: "米", GB: "英", JP: "日", EU: "欧", CN: "中" },
-    en: { US: "US", GB: "UK", JP: "JP", EU: "EU", CN: "CN" },
+    ja: { US: "米", GB: "英", JP: "日", EU: "欧", CN: "中", KR: "韓", AU: "豪", DE: "独", CH: "瑞" },
+    en: { US: "US", GB: "UK", JP: "JP", EU: "EU", CN: "CN", KR: "KR", AU: "AU", DE: "DE", CH: "CH" },
   };
 
   const CAT_LABEL = {
