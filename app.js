@@ -30,8 +30,8 @@ window.flagSvg = function (code) {
       navIndex: "制作物",
       navProfile: "プロフィール・研究",
       heroTitle: "調べもの・研究のために作った道具。",
-      heroLede: "外交史料の公開速報、世界40機関の横断検索MCP、PDF研究ワークベンチ、LLM比較データセットなど、GitHubで公開している8つの制作物をまとめています。",
-      catTitle: "制作物目録（8件）",
+      heroLede: "外交史料の公開速報、世界40機関の横断検索MCP、PDF研究ワークベンチ、LLM比較データセットなど、GitHubで公開している制作物をまとめています。",
+      catTitle: "制作物目録",
       groupMain: "公文書・国際政治・研究ツール",
       groupOther: "その他のツール・市場検証",
       catAll: "すべて",
@@ -64,8 +64,8 @@ window.flagSvg = function (code) {
       navIndex: "Works",
       navProfile: "Profile & Research",
       heroTitle: "Tools & datasets I've built.",
-      heroLede: "An index of eight open-source tools and datasets on GitHub—covering diplomatic archive trackers, a 40-institution MCP server, a local PDF workbench, and multilingual LLM benchmarks.",
-      catTitle: "Index of Works (8)",
+      heroLede: "An index of tools and datasets on GitHub covering diplomatic archive trackers, a 40-institution MCP server, a local PDF workbench, and multilingual LLM benchmarks.",
+      catTitle: "Index of Works",
       groupMain: "Archives, Geopolitics & Research",
       groupOther: "Other Tools & Markets",
       catAll: "All",
@@ -256,6 +256,7 @@ window.flagSvg = function (code) {
       ${w.preview ? `<img class="drawer-preview" src="${esc(w.preview)}" alt="${esc(state.lang === "ja" ? w.titleJa : w.titleEn)} preview" loading="lazy">` : ""}
       <div class="drawer-actions">
         ${w.live ? `<a class="btn-solid" href="${safeHref(w.live)}" target="_blank" rel="noopener noreferrer">${esc(t.dOpenLive)}</a>` : ""}
+        ${w.digitization ? `<a class="btn-ghost" href="${safeHref(w.digitization)}" target="_blank" rel="noopener noreferrer">${state.lang === "ja" ? "電子化状況" : "Digitization"} ↗</a>` : ""}
         <a class="btn-ghost" href="${safeHref(w.repo)}" target="_blank" rel="noopener noreferrer">${esc(t.dOpenRepo)}</a>
       </div>
       <div class="drawer-section">
